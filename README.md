@@ -51,7 +51,7 @@ RAG_Project/
 
 ```bash
 # Clone the repository
-git clone https://github.com/hemrajgokhale1/RAG_Project.git
+git clone https://github.com/hemrajgokhale/RAG_Project.git
 cd RAG_Project
 
 # Create and activate a virtual environment
